@@ -1,0 +1,18 @@
+
+# House Price Prediction
+
+A simple machine learning project demonstrating a full pipeline using the California Housing dataset.
+
+## Contents
+
+- `house_price.ipynb` - Jupyter notebook containing the workflow.
+- `random_forest_model.joblib` - (created if you run the notebook) saved model file.
+- `requirements.txt` - libraries used.
+
+## How to run
+
+1. Clone the repo.
+2. (Optional) Create a virtual environment: `python -m venv venv` and activate it.
+3. Install requirements: `pip install -r requirements.txt`
+4. Open `house_price.ipynb` in Jupyter or run it in Google Colab.
+5. Run cells from top to bottom.
